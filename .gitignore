@@ -1,0 +1,5 @@
+portfolio-env/
+analyst-env/
+__pycache__/
+.streamlit/
+*.pyc
